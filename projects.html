@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Projects</title>
+    <link rel="stylesheet" href="projects.css">
+</head>
+<body>
+    <header>
+    <div class="logo">
+        <h1>Projects<span>.</span></h1>
+    </div>
+    <nav>
+        <ul>
+            <li><a href="demo.html">Home</a></li>
+        </ul>
+        <label class="toggle-switch" for="theme-toggle">
+            <input type="checkbox" id="theme-toggle" title="Toggle dark/light theme">
+            <span class="slider round"></span>
+        </label>
+    </nav>
+</header>
+
+    <main>
+        <section id="projects-list">
+            <h2>Featured Projects</h2>
+
+            <div class="project-card">
+                <h3>Maze-Solving Robot</h3>
+                <p>A miniature robot designed to navigate and solve complex mazes efficiently. This project is a great example of combining mechanical design with smart programming.</p>
+                <div class="components">
+                    <h4>Key Components:</h4>
+                    <ul>
+                        <li><strong>Microcontroller:</strong> Arduino Mega Mini (chosen for its compact size and powerful processing, ideal for intricate pathfinding algorithms).</li>
+                        <li><strong>Sensors:</strong> IR Proximity Sensors (for wall detection and distance measurement).</li>
+                        <li><strong>Actuators:</strong> DC Gear Motors (provide high torque for quick turns).</li>
+                        <li><strong>Power:</strong> 9V Lithium-ion Battery Pack.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <h3>Autonomous Delivery Drone</h3>
+                <p>A drone capable of autonomous navigation and package delivery. This project explores GPS integration, flight stabilization, and object detection.</p>
+                <div class="components">
+                    <h4>Key Components:</h4>
+                    <ul>
+                        <li><strong>Microcontroller:</strong> Raspberry Pi 4 (used for its processing power to handle real-time image processing for landing).</li>
+                        <li><strong>Sensors:</strong> GPS Module (for precise location tracking), Gyroscope/Accelerometer (for stable flight).</li>
+                        <li><strong>Actuators:</strong> Brushless DC Motors (for high-efficiency lift).</li>
+                        <li><strong>Power:</strong> High-Capacity LiPo Battery.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <h3>Robotic Arm Manipulator</h3>
+                <p>A multi-axis robotic arm designed for precision tasks like pick-and-place. This project focuses on kinematics and servo control.</p>
+                <div class="components">
+                    <h4>Key Components:</h4>
+                    <ul>
+                        <li><strong>Microcontroller:</strong> Arduino UNO (simple and robust, perfect for controlling multiple servo motors).</li>
+                        <li><strong>Actuators:</strong> MG996R Servo Motors (provide strong and reliable rotation for each joint).</li>
+                        <li><strong>Interface:</strong> Joystick Module (for manual control and calibration).</li>
+                        <li><strong>Power:</strong> External Power Supply (due to high power consumption of the servos).</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="project-card">
+                <h3>Obstacle-Avoiding Robot</h3>
+                <p>A classic beginner project that uses a simple microcontroller like an Arduino and an ultrasonic sensor. The robot detects objects in its path and changes direction to avoid a collision. This teaches sensor integration and basic decision-making logic.</p>
+                <div class="components">
+                    <h4>Key Components:</h4>
+                    <ul>
+                        <li><strong>Microcontroller:</strong> Arduino Uno</li>
+                        <li><strong>Sensors:</strong> Ultrasonic sensor (HC-SR04)</li>
+                        <li><strong>Actuators:</strong> DC motors, motor driver shield (L298N)</li>
+                        <li><strong>Power:</strong> Battery pack</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="project-card">
+                <h3>Automated Fire-Fighting Robot</h3>
+                <p>A mobile robot equipped with a flame sensor and a small fan or water dispenser. It roams an area, detects a flame, and moves toward it to extinguish it.</p>
+                <div class="components">
+                    <h4>Key Components:</h4>
+                    <ul>
+                        <li><strong>Microcontroller:</strong> Arduino Mega</li>
+                        <li><strong>Sensors:</strong> Flame sensor</li>
+                        <li><strong>Actuators:</strong> DC motors, water pump or fan, L298N motor driver</li>
+                        <li><strong>Power:</strong> Battery pack</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="project-card">
+                <h3>Self-Balancing Robot</h3>
+                <p>A two-wheeled robot that uses a gyroscope and accelerometer to constantly adjust its motors to stay upright, much like a Segway. This is a challenging project focused on stability and control theory.</p>
+                <div class="components">
+                    <h4>Key Components:</h4>
+                    <ul>
+                        <li><strong>Microcontroller:</strong> Arduino or ESP32</li>
+                        <li><strong>Sensors:</strong> IMU sensor (MPU6050)</li>
+                        <li><strong>Actuators:</strong> DC motors, motor driver</li>
+                        <li><strong>Power:</strong> Battery pack</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Robotics Innovations. All Rights Reserved.</p>
+    </footer>
+
+    <script src="projects.js"></script>
+</body>
+</html>
